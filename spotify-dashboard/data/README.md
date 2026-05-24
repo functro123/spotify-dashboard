@@ -21,3 +21,5 @@ in my music habits.
 4. Run: python visualize.py
 
 ## What I learned
+Building this project honestly taught me how to connect to a real API and handle live data, which is super different from working with sample datasets like we usually do in class. The most challenging part for me was setting up the authentication flow with Spotify and managing environment variables properly and securely. I learned why keeping API keys out of your code matters — unless you want somebody else to take them. I also learned how to use a .env file to protect sensitive credentials.
+On the other side, writing SQL queries against a real database I built myself helped me understand how analysts are actually able to pull and shape data before even visualizing it. If I were to continue this project I would pull more historical data and add a full web interface so anyone could just log in and see their own statistics. I would also add audio features like energy and tempo to do an even deeper analysis on listening mood patterns.
